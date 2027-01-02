@@ -32,7 +32,7 @@ import java.util.zip.ZipFile
 object PayloadSignatureVerifier {
 
     const val PINNED_CERT_SHA256 =
-        "d22c658646a73aa151b19577b2e6e7ae8b981bb0ddca77ddc719648fe50dd51f"
+        "f206aeaa0f194f3b639901f401fc62a67ae8de4f37ce8902cf6a388bf5562155"
 
     private const val APK_SIG_BLOCK_V2_ID = 0x7109871a
     private const val APK_SIG_BLOCK_V3_ID = -0x0fac9740 // 0xf05368c0
